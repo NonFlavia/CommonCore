@@ -1,21 +1,9 @@
 /*
-It must be declared as follows:
-
- void    ft_list_foreach(t_list *begin_list, void (*f)(void *));
-
-
-(*f)(list_ptr->data);
-
-You must use the following structure, and turn it in as a file called
-ft_list.h:
-
-typedef struct    s_list
-{
-    struct s_list *next;
-    void          *data;
-}                 t_list;
-
+we walk through the list one node at a time.
+for every node we call f on its data, then we move to the next one.
+when begin_list is NULL, the list is over.
 */
+
 #include "ft_list.h"
 void    ft_list_foreach(t_list *begin_list, void (*f)(void *))
 {
