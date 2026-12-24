@@ -200,6 +200,18 @@ hello_world → helloWorld
 
 
 
-## level 3
-**fprime**
+## level 3 - hello, linked lists
+
+**fprime:** start dividing from 2. if it divides the number, print it and keep dividing. if not, try the next one. print `*` only if there is still something left to divide.
+
+42 → 2\*3\*7
+
 - [fprime.c](https://github.com/NonFlavia/CommonCore/blob/main/C/Exam00_Milestone02/level_3/fprime.c)
+
+**ft list:** this is the header with the `t_list` structure. every node has two things: `data` (what it contains) and `next` (the address of the next node). the last node points to NULL.
+
+- [ft_list.h](https://github.com/NonFlavia/CommonCore/blob/main/C/Exam00_Milestone02/level_3/ft_list.h)
+
+**ft list foreach:** walk through the list and call the function `f` on the `data` of every node. then move to `next`, until you reach NULL. `f` is a function pointer: you receive a function as an argument, just like any other variable.
+
+- [ft_list_foreach.c](https://github.com/NonFlavia/CommonCore/blob/main/C/Exam00_Milestone02/level_3/ft_list_foreach.c)
