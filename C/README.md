@@ -18,7 +18,7 @@ In this project i had to recreate a function similar to printf \
 (va_list)--(va_arg)--(va_end)--(ap)or(*ap)or(&ap)?--(int... Or another datatype?)
 
 ### get_next_line
-I made the project and i did get bonuses too but i have to clean a little the code before posting it :D stay turned
+Reads a file descriptor one line at a time. The bonus is included. ^_^
 
 ### Exam00_Milestone2
 A guide to handle exam00 of milestone02 of Common Core
